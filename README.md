@@ -5,6 +5,7 @@
 Built from scratch starting **December 7, 2026** for the **Superteam x CoinGecko: Long Tail Hackathon** (**AI Agents** track).
 
 - **Live Agent Workbench:** https://seois011011-hue.github.io/solana-tradeguard-mcp/
+- **HD Walkthrough Video (1080p):** https://youtu.be/jwTVSzgN148 (source: [`demo/tradeguard-demo.mp4`](./demo/tradeguard-demo.mp4) & Release `v1.0.0`)
 - **Zero-Dependency MCP Server Entry:** `src/mcp-server.mjs` (`mcp-config.example.json`)
 
 > **Data by CoinGecko API** — Every swap quote verdict, due-diligence memo, move explanation, and treasury valuation cites live [CoinGecko API](https://www.coingecko.com/en/api).

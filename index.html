@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>TradeGuard MCP — Grounded CoinGecko + Solana AI Agent Server</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <span class="logo">🛡️ TradeGuard MCP</span>
+      <span class="sub">Grounded CoinGecko + Solana RPC MCP Server &amp; Treasury Guard</span>
+    </div>
+    <span class="cg-badge">Data by CoinGecko API</span>
+  </header>
+
+  <main class="container">
+    <section class="panel">
+      <div class="tabs">
+        <button class="tab active" data-tool="check_swap_quote">1. check_swap_quote</button>
+        <button class="tab" data-tool="due_diligence_memo">2. due_diligence_memo</button>
+        <button class="tab" data-tool="why_did_it_move">3. why_did_it_move</button>
+        <button class="tab" data-tool="squads_treasury_policy_check">4. squads_treasury_policy_check</button>
+      </div>
+
+      <div id="inputsBar" class="inputs-grid"></div>
+      <div class="run-row">
+        <button id="runToolBtn" class="btn-primary">Execute Grounded MCP Tool</button>
+        <span id="statusText" class="muted">Ready — every figure cites live CoinGecko API + Solana Mainnet RPC</span>
+      </div>
+    </section>
+
+    <div class="two-col">
+      <section class="panel">
+        <h2>Agent Verdict &amp; Structured Output</h2>
+        <div id="verdictCard" class="verdict-box">Click Execute to query live CoinGecko + Solana RPC...</div>
+        <h3>Provenance Citations (Zero Hallucinations)</h3>
+        <ul id="citationsList" class="citations"></ul>
+      </section>
+
+      <section class="panel">
+        <h2>MCP JSON-RPC 2.0 Wire Trace</h2>
+        <pre id="mcpTrace" class="codebox"></pre>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <span>Data by CoinGecko API • Zero-dependency Node MCP stdio (`src/mcp-server.mjs`) • MIT License</span>
+  </footer>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

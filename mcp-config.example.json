@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "tradeguard-coingecko-solana": {
+      "command": "node",
+      "args": ["src/mcp-server.mjs"],
+      "env": {
+        "COINGECKO_API_KEY": "",
+        "COINGECKO_PRO": "0",
+        "SOLANA_RPC_URL": "https://api.mainnet-beta.solana.com"
+      }
+    }
+  }
+}

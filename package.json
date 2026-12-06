@@ -1,0 +1,16 @@
+{
+  "name": "solana-tradeguard-mcp",
+  "version": "1.0.0",
+  "description": "Grounded CoinGecko + Solana RPC Model Context Protocol (MCP) Server, Squads treasury monitor, and trade-quote deviation guard.",
+  "type": "module",
+  "bin": {
+    "tradeguard-mcp": "./src/mcp-server.mjs",
+    "tradeguard": "./cli/tradeguard.mjs"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "mcp": "node src/mcp-server.mjs",
+    "check": "node cli/tradeguard.mjs check --in SOL --out USDC --amount 10 --quoted 580"
+  },
+  "license": "MIT"
+}
